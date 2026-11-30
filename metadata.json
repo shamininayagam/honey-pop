@@ -1,0 +1,6 @@
+{
+  "name": "HoneyPop — Raw Rooftop Honey",
+  "description": "Playful, unfiltered, cold-extracted honey harvested from urban rooftop meadows by the HoneyHive collective.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
